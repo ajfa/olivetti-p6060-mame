@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+pack/README.txt text eol=crlf
+*.json text eol=lf
+*.imd -text
+*.IMD -text
+*.bin -text
+*.png -text
+*.7z -text
+*.zip -text
